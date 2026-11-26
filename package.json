@@ -1,0 +1,15 @@
+{
+    "name": "q-simutron",
+    "version": "1.0.0",
+    "description": "Q-Simutron: Enterprise-Grade Generative AI Platform",
+    "private": true,
+    "scripts": {
+        "build": "npm run build --prefix public/backend && npm run build --prefix public/frontend",
+        "start": "cd public/backend && npm run build && node dist/server.js",
+        "local": "npx concurrently \"npm run dev --prefix public/backend\" \"npm run dev --prefix public/frontend\"",
+        "postinstall": "npm install --prefix public/backend && npm install --prefix public/frontend"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
